@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Programación PHP</title>
+</head>
+<body>
+    <h1> Programación PHP (09/10/25;18/10/25) </h1> 
+    <p> preguntas: teoricas y de codigo</p>
+
+    <h5> 1-¿Qué es PHP y para qué se utiliza principalmente? </h5>
+    <p>es un lenguaje de programación de código abierto utilizado principalmente para el desarrollo web <br>
+        del lado del servidor,  que permite crear sitios web dinámicos y aplicaciones web.  </p>
+    </section>
+
+    <h5> 2-Explica la diferencia entre las variables locales y globales en PHP. </h5>
+    <p>Las variables locales se definen dentro de una función y solo son accesibles en su interior, <br>
+     desapareciendo cuando la función termina. mientras Las variables globales se declaran fuera de <br>
+     cualquier función y pueden ser accedidas desde cualquier parte del script, aunque para modificarlas <br>
+      dentro de una función se requiere la palabra clave global o usar la matriz $GLOBALS.  </p>
+    </section>
+
+    <h5> 3-¿Qué es una estructura de control? Da un ejemplo con if o switch. </h5>
+    <p> es una construcción de programación que altera el flujo secuencial de un programa para permitir <br>
+          toma de decisiones o la repetición de tareas. ejemplo con if: // en seudocodigo 
+        INT edad = 27;
+        if (edad >= 18) {
+            // este bloque se ejecuta si la condicion es verdadera
+            echo "Eres mayor de edad.";
+        } else {
+            // este bloque se ejecuta si la condicion es falsa
+             echo ("Eres mwnor de edad.");
+        }
+        </p>
+    </section> 
+
+    <h5>4-Crea un pequeño script PHP que muestre si un número es par o impar. </h5>
+    <p>
+    ?php
+    // este escript usa el operador módulo (%) para verificar si un numero es par o impar.
+    // define el numero que quiere comprobar
+    $numero = 45;
+
+    // comprueba si el numero es par o impar
+    if ($numero % 2 == 0) {
+        echo "el numero $numero es par.";
+    } else {
+        echo "el numero $numero es impar.";
+    }
+    ?>
+    </p>
+    </section>
+
+    <h5>5- ¿Qué función se utiliza para incluir archivos en PHP?</h5>
+    <p>Las funciones para incluir archivos en PHP son include, include_once, require y require_once. <br>
+        Las funciones include y include_once generan una advertencia si el archivo no se encuentra, <br>
+         mientras que require y require_once provocan un error fatal y detienen la ejecución.  </p> 
+    </section>
+
+    <h5> 6- ¿Cómo se conecta PHP con una base de datos MySQL?</h5>
+    <p>Para conectar PHP con una base de datos MySQL, se utilizan extensiones como MySQLi o PDO. <br>
+     Se debe  la conexión usando las credenciales de la base de datos (servidor, usuario, contraseña <br>
+     y nombre de la base de datos) con mysqli_connect() o creando un objeto PDO, y luego se puede <br>
+     realizar la conexión y ejecutar consultas SQL </p>
+    </section>
+
+    <h5> 7- Explica brevemente qué son los arreglos asociativos en PHP.</h5>
+    <p>Los arreglos asociativos en PHP son estructuras de datos que almacenan pares de clave-valor, <br>
+     donde la clave es una cadena (un nombre) en lugar de un índice numérico. Esto permite acceder a <br>
+     los valores usando nombres descriptivos en lugar de posiciones numéricas, lo que los hace muy <br>
+     útiles para organizar y manipular datos relacionados, como los de un usuario o un producto.  </p>
+    </section>
+
+    <h5>8-¿Qué diferencia hay entre echo y print? </h5>
+    <p>La diferencia principal es que echo no devuelve un valor, es ligeramente más rápido, puede <br>
+     imprimir múltiples argumentos y no se puede usar en expresiones, mientras que print siempre <br>
+     devuelve 1 (lo que permite usarlo en expresiones), solo acepta un argumento, y es marginalmente <br>
+     más lento. Ambas se utilizan para enviar datos a la pantalla y pueden ser escritas sin paréntesis. </p>
+    </section>
+
+</body>
+</html>
